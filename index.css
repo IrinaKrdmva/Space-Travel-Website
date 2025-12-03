@@ -1,4 +1,13 @@
 /* ------------------- */
+/* Custom properties   */
+/* ------------------- */
+:root {
+  --clr-white: #ffffff;
+  --clr-light: #d0d6f9;
+  --clr-dark: #0b0d17;
+}
+
+/* ------------------- */
 /* Reset               */
 /* ------------------- */
 /* https://piccalil.li/blog/a-modern-css-reset/ */
@@ -86,4 +95,26 @@ select {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap; /* added line */
   border: 0;
+}
+
+/* colors */
+
+.bg-dark {
+  background-color: var(--clr-dark);
+}
+.bg-accent {
+  background-color: var(--clr-light);
+}
+.bg-white {
+  background-color: var(--clr-white);
+}
+
+.text-dark {
+  color: var(--clr-dark);
+}
+.text-accent {
+  color: var(--clr-light);
+}
+.text-white {
+  color: var(--clr-white);
 }
